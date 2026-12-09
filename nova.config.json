@@ -412,9 +412,7 @@
       "bundles": [
         "nova"
       ],
-      "patterns": [
-        "graphify-out/"
-      ]
+      "patterns": []
     }
   },
   "agents": [
@@ -422,6 +420,19 @@
     "codex"
   ],
   "recipes": {
+    "docker": {
+      "sync-image": {
+        "enabled": true
+      }
+    },
+    "docker-hub": {
+      "sync-identity": {
+        "enabled": true
+      },
+      "sync-policies": {
+        "enabled": true
+      }
+    },
     "github": {
       "sync-actions": {
         "enabled": true
@@ -473,10 +484,18 @@
             "thumbnailDatabase": true
           }
         }
+      },
+      "sync-versions": {
+        "enabled": true
       }
     },
     "nova-config": {
       "normalize-order": {
+        "enabled": true
+      }
+    },
+    "pfsense": {
+      "sync-identity": {
         "enabled": true
       }
     },
@@ -499,6 +518,11 @@
     },
     "tsconfig": {
       "sync-references": {
+        "enabled": true
+      }
+    },
+    "xcodegen": {
+      "exclude-agent-folders": {
         "enabled": true
       }
     },
@@ -723,7 +747,9 @@
   "settings": {
     "changelog": {
       "workspaceOrder": [
-        "lock-inactive-threads"
+        "lock-inactive-threads",
+        "lock-inactive-threads-project",
+        "lock-inactive-threads-docs"
       ]
     },
     "coverage": {
