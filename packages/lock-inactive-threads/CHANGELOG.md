@@ -1,5 +1,11 @@
 # lock-inactive-threads
 
+## 1.0.18 - 2026-12-12
+
+### UPDATED
+- Nova 0.62.1 and Docusaurus Preset Nova 0.62.1, splitting GitHub Pages publish jobs, raising publish workflow timeouts to 60 minutes, and refreshing documentation conventions.
+- Dependency pins for zod (4.6.7) and glob (15.0.3) to address security advisories.
+
 ## 1.0.17 - 2026-12-09
 
 ### UPDATED

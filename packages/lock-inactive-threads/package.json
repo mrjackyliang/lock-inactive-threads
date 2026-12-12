@@ -1,6 +1,6 @@
 {
   "name": "lock-inactive-threads",
-  "version": "1.0.17",
+  "version": "1.0.18",
   "license": "MIT",
   "exports": {
     ".": {
@@ -34,8 +34,8 @@
   "dependencies": {
     "@actions/core": "1.10.1",
     "@actions/github": "6.0.0",
-    "@cbnventures/nova": "0.61.1",
-    "zod": "4.4.3"
+    "@cbnventures/nova": "0.62.1",
+    "zod": "4.6.7"
   },
   "devDependencies": {
     "@github/local-action": "1.5.1",
