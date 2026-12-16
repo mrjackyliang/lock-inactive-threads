@@ -1,5 +1,13 @@
 # lock-inactive-threads
 
+## 1.0.19 - 2026-12-16
+
+### UPDATED
+- Nova 0.65.0 and Docusaurus Preset Nova 0.65.0, which refresh the repository's Docker conventions.
+
+### ADDED
+- The documentation site now shows a CookieGate cookie consent banner.
+
 ## 1.0.18 - 2026-12-12
 
 ### UPDATED
