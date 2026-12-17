@@ -1,5 +1,11 @@
 # lock-inactive-threads
 
+## 1.0.20 - 2026-12-17
+
+### UPDATED
+- PayPal donation links in funding configuration, README files, and Nova configuration now point to https://liang.casa/paypal.
+- Nova 0.66.0 and @cbnventures/docusaurus-preset-nova 0.66.0, adding automatic embedded privacy policy pass-through support for CookieGate v2.0.0+.
+
 ## 1.0.19 - 2026-12-16
 
 ### UPDATED
