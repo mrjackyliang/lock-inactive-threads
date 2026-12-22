@@ -1,5 +1,15 @@
 # lock-inactive-threads
 
+## 1.0.21 - 2026-12-22
+
+### UPDATED
+- Nova 0.70.0 and Docusaurus Preset Nova 0.70.0, which self-host the documentation fonts, fix actionlint errors in the generated GitHub workflows, and stop the sponsor check workflow early when its personal access token is not set.
+- Tests now run once per check through `check:coverage`, and the project root and documentation site also report coverage.
+
+### ADDED
+- The documentation site's cookie window now links to a Website Privacy Addendum.
+- Contributor conventions for Gemini through a new `GEMINI.md` file.
+
 ## 1.0.20 - 2026-12-17
 
 ### UPDATED
