@@ -1,5 +1,16 @@
 # lock-inactive-threads
 
+## 1.0.22 - 2026-12-26
+
+### UPDATED
+- Documentation footer legal links and the cookie window now point to the project-specific Terms of Use and Privacy Policy pages.
+
+### FIXED
+- Documentation footer layout and link rendering via Docusaurus Preset Nova 0.70.2.
+
+### ADDED
+- Project-specific Terms of Use (/terms/) and Privacy Policy (/privacy/) addendum pages on the documentation site, with /website-privacy/ redirecting to /privacy/.
+
 ## 1.0.21 - 2026-12-22
 
 ### UPDATED
