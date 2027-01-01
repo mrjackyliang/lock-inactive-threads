@@ -1,5 +1,10 @@
 # lock-inactive-threads
 
+## 1.0.23 - 2027-01-01
+
+### UPDATED
+- Upgrade the Nova CLI and Docusaurus Preset Nova to 0.71.1.
+
 ## 1.0.22 - 2026-12-26
 
 ### UPDATED
